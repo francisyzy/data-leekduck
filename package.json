@@ -7,7 +7,7 @@
   "author": "Ze-Hao Wang",
   "license": "MIT",
   "scripts": {
-    "start": "ts-node ./src/index.ts"
+    "start": "TZ=Asia/Taipei ts-node ./src/index.ts"
   },
   "dependencies": {
     "fs-extra": "11.1.0",
